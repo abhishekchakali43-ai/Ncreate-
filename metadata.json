@@ -1,0 +1,6 @@
+{
+  "name": "ncreate",
+  "description": "One Topic. Endless Content. Turn any idea into hooks, Telugu & multilingual scripts, scene prompts, voice-over text, titles, hashtags, and editing plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

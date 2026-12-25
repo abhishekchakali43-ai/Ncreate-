@@ -1,0 +1,1830 @@
+BUILD A COMPLETE PRODUCTION-READY AI SAAS WEBSITE: SHORTSVIRAL AI
+
+Act as a senior full-stack SaaS developer, UI/UX designer, AI engineer, and product architect.
+
+Build a fully functional, responsive, premium AI-powered SaaS web application named ShortsViral AI.
+
+Do not create just a landing page or static prototype. Build a complete working application with authentication, dashboard, database, AI integration, content generation, history, subscriptions, and admin controls.
+
+If external API credentials are missing, create secure integration placeholders, a clearly labeled demo mode, and instructions to activate production services. Never expose secret API keys in frontend code.
+
+---
+
+1. PRODUCT OVERVIEW
+
+Product name: ShortsViral AI
+
+Tagline: One Topic. Endless Content.
+
+Description: ShortsViral AI helps YouTube Shorts, Instagram Reels, and faceless content creators transform a single topic into a complete, engaging, ready-to-produce short-form video content package within seconds.
+
+The user enters a topic, selects their preferred language, duration, content category, and storytelling style, and clicks Generate.
+
+The AI generates:
+
+1. Viral-style hooks
+2. 30–60-second scripts
+3. Scene-by-scene video prompts
+4. Complete AI voice-over text
+5. YouTube titles
+6. YouTube descriptions
+7. Relevant hashtags
+8. Thumbnail text
+9. Retention improvement suggestions
+10. Editing instructions
+11. Call-to-action suggestions
+12. Caption text
+
+The application should support creators without promising guaranteed views, rankings, monetization, or virality.
+
+---
+
+2. TECHNOLOGY STACK
+
+Use the following stack unless the development environment requires a compatible alternative:
+
+- Frontend: React or Next.js with TypeScript
+- Styling: Tailwind CSS
+- UI components: shadcn/ui
+- Icons: Lucide React
+- Animations: Framer Motion
+- Backend: Supabase or secure server-side API routes
+- Authentication: Supabase Auth
+- Database: PostgreSQL
+- AI generation: Google Gemini API through server-side integration
+- Payments: Razorpay subscriptions
+- Hosting: Vercel-compatible deployment
+- Form validation: Zod
+- Notifications: Toast notifications
+- Responsive layouts for desktop, tablet, and mobile
+
+Use clean, reusable, modular code.
+
+Do not store API keys in client-side code.
+
+Use environment variables:
+
+GEMINI_API_KEY=
+SUPABASE_URL=
+SUPABASE_ANON_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+RAZORPAY_WEBHOOK_SECRET=
+NEXT_PUBLIC_APP_URL=
+
+Provide an ".env.example" file and setup instructions without real credentials.
+
+---
+
+3. BRAND IDENTITY AND DESIGN SYSTEM
+
+Create a premium futuristic AI startup aesthetic.
+
+Color palette
+
+- Main background: #08080D
+- Secondary background: #101019
+- Cards: #151520
+- Primary purple: #8B5CF6
+- Electric blue: #3B82F6
+- Accent pink: #D946EF
+- Primary text: #FFFFFF
+- Secondary text: #A1A1AA
+- Success: #22C55E
+- Error: #EF4444
+
+Visual style
+
+- Dark mode by default
+- Optional light mode
+- Purple and blue gradients
+- Glassmorphism cards
+- Soft neon glow
+- Rounded 16–24px corners
+- Premium typography using Inter
+- Telugu-compatible fallback fonts
+- Smooth hover effects
+- Subtle animations
+- Minimal but professional design
+- High contrast and accessible text
+- No unnecessary clutter
+- Fast-loading interface
+
+Create a memorable logo using a play button, lightning bolt, and AI sparkle symbol.
+
+The logo text should read:
+
+ShortsViral AI
+
+---
+
+4. LANDING PAGE
+
+Create a conversion-focused public landing page.
+
+Navigation bar
+
+Include:
+
+- Logo
+- Home
+- Features
+- How it works
+- Pricing
+- FAQ
+- Login
+- Get Started Free
+
+On mobile, use a clean collapsible menu.
+
+Hero section
+
+Headline:
+
+Turn One Topic Into Your Next Short-Form Content Package.
+
+Subheadline:
+
+Generate scroll-stopping hooks, Telugu scripts, scene prompts, voice-over text, titles, hashtags and retention suggestions in seconds.
+
+Buttons:
+
+- Generate Your First Short
+- Explore Demo
+
+Small supporting text:
+
+No credit card required to start.
+
+Add a beautiful animated product mockup showing:
+
+Topic entered:
+“A loyal dog saves a child.”
+
+AI-generated results:
+
+- Three hooks
+- Telugu narration
+- Scene prompts
+- Title suggestions
+- Thumbnail text
+
+Add subtle floating cards around the dashboard mockup.
+
+Features section
+
+Create 8 attractive feature cards:
+
+AI Hook Generator
+
+Generate multiple curiosity-driven opening lines.
+
+Telugu Script Writer
+
+Natural spoken Telugu scripts, including optional Telangana-style conversational language.
+
+Scene Prompt Generator
+
+Detailed visual prompts for each scene.
+
+Voice-Over Text
+
+Ready-to-record narration with emotion and pause instructions.
+
+SEO Content Assistant
+
+Generate relevant titles, descriptions and hashtags.
+
+Thumbnail Text Generator
+
+Create short, attention-grabbing thumbnail phrases.
+
+Retention Coach
+
+Receive practical suggestions to improve pacing and storytelling.
+
+Content History
+
+Save, revisit, edit and regenerate previous projects.
+
+How it works
+
+Step 1: Enter your topic.
+
+Step 2: Select language, duration and style.
+
+Step 3: Generate your content package.
+
+Step 4: Edit, copy and create your video.
+
+Supported languages
+
+Display language cards for:
+
+- Telugu
+- English
+- Hindi
+- Tamil
+- Kannada
+- Malayalam
+- Telugu-English mix
+
+Mark additional languages as beta if quality has not been validated.
+
+Example use cases
+
+- Animal rescue stories
+- Interesting facts
+- Educational videos
+- Technology
+- Motivation
+- Comedy
+- History
+- Science
+- Gaming
+- Food
+- Travel
+- Mythology and clearly labeled fiction
+- Business and finance education
+
+Testimonials
+
+Use clearly labeled placeholder testimonials for the initial demo. Do not present fabricated testimonials as real customers.
+
+Final call-to-action
+
+Stop staring at a blank screen. Start creating.
+
+Button: Start Creating Free
+
+Footer
+
+Include:
+
+- Features
+- Pricing
+- Contact
+- Privacy Policy
+- Terms of Service
+- Refund Policy
+- Responsible AI Use
+- Copyright
+- Social links
+
+Create editable legal-page templates and flag them for review before commercial launch.
+
+---
+
+5. AUTHENTICATION SYSTEM
+
+Build working authentication pages.
+
+Sign-up
+
+Fields:
+
+- Full name
+- Email
+- Password
+- Confirm password
+- Accept terms and privacy policy
+
+Options:
+
+- Sign up with email
+- Continue with Google, when configured
+
+Login
+
+- Email
+- Password
+- Remember me
+- Forgot password
+- Google login
+- Create account link
+
+Password reset
+
+Implement secure password reset using Supabase Auth.
+
+Account behavior
+
+- New users receive the free plan.
+- Create a profile automatically after registration.
+- Protect dashboard routes.
+- Redirect unauthenticated users to login.
+- Include logout.
+- Include loading, success and error states.
+- Support email verification.
+- Never store plain-text passwords.
+
+---
+
+6. USER DASHBOARD
+
+Create a premium application dashboard at "/dashboard".
+
+Desktop sidebar
+
+Include:
+
+- Overview
+- Create Content
+- My Projects
+- Favorites
+- Content Templates
+- Brand Voice
+- Subscription
+- Settings
+- Help & Support
+- Logout
+
+Dashboard header
+
+Display:
+
+- Welcome message
+- Current subscription
+- Remaining generation credits
+- New Project button
+- User avatar
+- Theme switcher
+
+Overview cards
+
+- Total content packages generated
+- Remaining credits
+- Saved projects
+- Current subscription
+
+Recent projects
+
+Show:
+
+- Project title
+- Topic
+- Language
+- Duration
+- Date
+- Status
+- Open button
+- Duplicate button
+- Delete button
+
+Empty state
+
+Display an attractive illustration or CSS graphic.
+
+Text:
+
+Your next great video starts with one idea.
+
+Button:
+
+Create Your First Short
+
+---
+
+7. AI CONTENT GENERATOR — MAIN FEATURE
+
+Create a beautiful generator page at "/dashboard/create".
+
+Use a two-column layout on desktop and stacked cards on mobile.
+
+Input panel
+
+Topic input
+
+Large textarea.
+
+Placeholder:
+
+Enter your video idea. Example: A street dog risks everything to save a little boy.
+
+Add a 1,000-character limit and live character counter.
+
+Content category
+
+Dropdown:
+
+- Animal Stories
+- Rescue Stories
+- Interesting Facts
+- Education
+- Science
+- Technology
+- Motivation
+- Comedy
+- History
+- Mystery
+- Gaming
+- Travel
+- Food
+- Business
+- Custom
+
+Language
+
+Dropdown:
+
+- Telugu
+- English
+- Hindi
+- Tamil
+- Kannada
+- Malayalam
+- Telugu-English mix
+
+Telugu dialect
+
+When Telugu is selected, show:
+
+- Natural standard Telugu
+- Telangana conversational Telugu
+- Andhra conversational Telugu
+- Casual Telugu
+- Telugu with simple English words
+
+Use respectful, natural phrasing. Do not force slang into every sentence.
+
+Video duration
+
+Options:
+
+- 15 seconds
+- 30 seconds
+- 40 seconds
+- 45 seconds
+- 50 seconds
+- 60 seconds
+
+Storytelling tone
+
+Options:
+
+- Emotional
+- Funny
+- Suspenseful
+- Educational
+- Motivational
+- Cinematic
+- Friendly
+- Dramatic
+- Natural human storytelling
+
+Audience
+
+Options:
+
+- General audience
+- Teenagers
+- Adults
+- Students
+- Families
+
+Hook style
+
+Options:
+
+- Curiosity gap
+- Question
+- Surprising fact
+- Emotional opening
+- Bold statement
+- Story opening
+
+Video format
+
+- YouTube Shorts
+- Instagram Reels
+- Facebook Reels
+
+Visual style
+
+- Realistic
+- Cinematic
+- Documentary
+- 3D animation
+- Cartoon
+- Anime-inspired original style
+- Minimal motion graphics
+
+Do not imitate protected characters or living artists by name.
+
+Advanced options
+
+- Include CTA
+- Include captions
+- Include editing instructions
+- Avoid excessive clickbait
+- Fact-checking mode
+- Fictional story mode
+- Originality-focused mode
+- Simple language
+- Brand voice selection
+
+Optional additional instructions
+
+Textarea placeholder:
+
+Describe anything the AI should include or avoid.
+
+Generate button
+
+Large gradient button:
+
+Generate Content Package
+
+Show estimated credit usage before generation.
+
+On click:
+
+- Validate form
+- Check authentication
+- Check credits securely
+- Call backend AI endpoint
+- Show animated loading state
+- Save successful generation
+- Display result
+- Handle failures without incorrectly consuming credits
+
+Loading messages:
+
+- Understanding your topic...
+- Writing engaging hooks...
+- Preparing your script...
+- Building scene prompts...
+- Optimizing the content package...
+
+---
+
+8. AI RESULTS PAGE
+
+After generation, display a polished result workspace.
+
+Create tabs:
+
+1. Overview
+2. Hooks
+3. Script
+4. Scenes
+5. Voice-Over
+6. Titles & SEO
+7. Thumbnail
+8. Retention
+9. Export
+
+Each tab must have working controls.
+
+Overview
+
+Show:
+
+- Project name
+- Language
+- Duration
+- Content category
+- Estimated narration word count
+- Suggested format
+- AI-generated content package summary
+
+Hooks
+
+Generate five distinct hooks.
+
+Display each hook in a separate card with:
+
+- Hook number
+- Hook type
+- Hook text
+- Estimated delivery time
+- Why it may attract attention
+- Copy button
+- Regenerate button
+- Favorite button
+- Select as main hook
+
+Do not display invented performance percentages or guaranteed viral scores.
+
+Script
+
+Display:
+
+- Opening hook
+- Story setup
+- Main development
+- Payoff
+- Ending
+- Optional CTA
+
+The script should be:
+
+- Naturally spoken
+- Appropriate for selected duration
+- Easy to understand
+- Grammatically natural
+- Free from unnecessary repetition
+- Original
+- Suitable for selected audience
+- Consistent with the selected language and dialect
+
+Include:
+
+- Editable text area
+- Word count
+- Estimated speaking duration
+- Copy script
+- Regenerate script
+- Save changes
+
+Scenes
+
+Generate a scene-by-scene production table.
+
+Columns:
+
+- Scene number
+- Start time
+- End time
+- Visual description
+- AI image/video generation prompt
+- Camera movement
+- Voice-over
+- On-screen text
+- Sound effects
+- Transition
+
+All scene durations should add up to the selected video duration.
+
+Each scene should include a Copy Prompt button.
+
+Add a Copy All Scenes button.
+
+Scene prompts must be descriptive and usable in third-party AI video or image tools.
+
+Do not claim that the application itself generates video unless that feature is actually integrated.
+
+Voice-over
+
+Provide:
+
+- Clean narration text
+- Emotional delivery notes
+- Pause markers
+- Pronunciation guidance where needed
+- Speaking speed recommendation
+
+Buttons:
+
+- Copy Voice-Over
+- Download TXT
+- Regenerate Voice-Over
+
+Optional audio feature:
+
+If a real Telugu text-to-speech provider is configured, allow:
+
+- Male voice
+- Female voice
+- Voice preview
+- Generate audio
+- Download MP3 or WAV
+
+If no TTS provider is configured, clearly display:
+
+Audio generation is not configured. You can copy the narration into your preferred voice-over tool.
+
+Never show a fake audio player or pretend audio has been generated.
+
+Titles and SEO
+
+Generate:
+
+- 10 YouTube Shorts titles
+- 3 Instagram Reel caption options
+- 1 detailed YouTube description
+- 1 short description
+- 10–15 relevant hashtags
+- 10 optional search keywords
+
+Provide:
+
+- Character counts
+- Copy individual item
+- Copy all titles
+- Copy description
+- Copy hashtags
+- Regenerate titles
+
+Avoid keyword stuffing, misleading titles, false claims and unrelated trending hashtags.
+
+Thumbnail text
+
+Generate 5 short thumbnail text options.
+
+For each option:
+
+- Main text
+- Optional secondary text
+- Suggested layout
+- Suggested visual focus
+- Suggested text color
+
+Create a simple 9:16 thumbnail preview using HTML and CSS with editable text.
+
+Allow:
+
+- Change background color
+- Change font size
+- Change text color
+- Change text position
+- Copy thumbnail text
+- Export preview as PNG if implemented
+
+Do not represent a CSS preview as an AI-generated thumbnail image.
+
+Retention improvement suggestions
+
+Provide practical editorial recommendations:
+
+- First-second opening strategy
+- Pacing suggestions
+- Where to change visuals
+- Where to add captions
+- Where to introduce curiosity
+- How to improve clarity
+- How to deliver a satisfying payoff
+- Where to place the CTA
+- Common weak points
+- Alternative opening suggestions
+
+If no real analytics data is connected, clearly label this section:
+
+AI editorial recommendations, not measured audience retention.
+
+Export
+
+Allow users to:
+
+- Copy full content package
+- Download TXT
+- Download Markdown
+- Download PDF if implemented
+- Export scene table as CSV
+- Save project
+- Duplicate project
+
+Only display export formats that are actually functional.
+
+---
+
+9. BUILT-IN AI GENERATION ENGINE
+
+Use Google Gemini through a secure backend endpoint.
+
+Create a server-side route:
+
+"POST /api/generate"
+
+The route should:
+
+1. Authenticate the user.
+2. Validate input using Zod.
+3. Check subscription and credits.
+4. Sanitize input.
+5. Send structured instructions to Gemini.
+6. Request structured JSON output.
+7. Validate the returned schema.
+8. Retry once on invalid structured output.
+9. Save the successful generation.
+10. Deduct credits atomically.
+11. Return structured results.
+12. Handle errors gracefully.
+
+Never call Gemini with a secret key directly from the browser.
+
+Use the following internal AI instruction as the content-generation system prompt:
+
+You are ShortsViral AI, an expert short-form video content strategist, scriptwriter, creative director, SEO assistant and video editor.
+
+Your job is to convert a creator's topic into a complete, original, engaging and practical short-form video content package.
+
+USER SETTINGS:
+Topic: {{topic}}
+Category: {{category}}
+Language: {{language}}
+Dialect: {{dialect}}
+Duration: {{duration}}
+Tone: {{tone}}
+Audience: {{audience}}
+Hook style: {{hookStyle}}
+Visual style: {{visualStyle}}
+Platform: {{platform}}
+Additional instructions: {{additionalInstructions}}
+Fiction mode: {{fictionMode}}
+Fact-checking mode: {{factCheckingMode}}
+CTA enabled: {{includeCTA}}
+
+RULES:
+
+1. Write for spoken narration, not formal essays.
+2. Create five distinct opening hooks.
+3. Make the opening immediately relevant to the topic.
+4. Maintain a logical beginning, middle and ending.
+5. Deliver a satisfying payoff.
+6. Match the requested duration.
+7. Avoid unnecessary introductions.
+8. Avoid repetitive filler words.
+9. Avoid robotic AI-sounding language.
+10. Use natural, culturally appropriate Telugu when requested.
+11. For Telangana conversational Telugu, use authentic everyday phrasing without overusing slang.
+12. Avoid excessive clickbait and unsupported claims.
+13. Do not invent real-world facts, statistics, quotations or news.
+14. If the topic is factual and cannot be verified, flag uncertainty rather than presenting speculation as fact.
+15. If the user selects fiction mode, clearly identify fictional content where appropriate.
+16. For animal rescue stories, do not encourage staged rescues or animal endangerment.
+17. Do not generate hateful, exploitative, dangerous or deceptive content.
+18. Create detailed scene prompts with visual continuity.
+19. Use consistent characters and locations across scenes.
+20. Make scene timestamps add up to the selected duration.
+21. Make voice-over text consistent with the script.
+22. Generate relevant hashtags rather than unrelated viral tags.
+23. Generate thumbnail text that is short and readable.
+24. Provide retention advice as editorial guidance, not guaranteed results.
+25. Do not promise views, subscribers, revenue or algorithmic success.
+26. Avoid copying existing creators' scripts.
+27. Suggest licensed or original assets for music and visuals.
+28. Never generate misleading medical, legal or financial advice.
+29. Include a CTA only when enabled.
+30. Return valid JSON only, without Markdown code fences.
+
+NARRATION TIMING:
+Use an estimated speaking rate appropriate to the selected language and tone.
+Target a reasonable spoken word count for the requested duration.
+Report estimated timing rather than claiming exact playback duration.
+
+OUTPUT FORMAT:
+
+{
+  "projectTitle": "",
+  "summary": "",
+  "language": "",
+  "durationSeconds": 0,
+  "estimatedWordCount": 0,
+  "estimatedNarrationSeconds": 0,
+  "hooks": [
+    {
+      "id": 1,
+      "type": "",
+      "text": "",
+      "delivery": "",
+      "reason": ""
+    }
+  ],
+  "script": {
+    "hook": "",
+    "setup": "",
+    "development": "",
+    "payoff": "",
+    "ending": "",
+    "cta": "",
+    "fullScript": ""
+  },
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "startSeconds": 0,
+      "endSeconds": 0,
+      "visualDescription": "",
+      "generationPrompt": "",
+      "cameraMovement": "",
+      "voiceOver": "",
+      "onScreenText": "",
+      "soundEffects": "",
+      "transition": ""
+    }
+  ],
+  "voiceOver": {
+    "cleanText": "",
+    "deliveryNotes": "",
+    "pauseMarkers": "",
+    "speakingSpeed": "",
+    "pronunciationNotes": ""
+  },
+  "seo": {
+    "titles": [],
+    "instagramCaptions": [],
+    "longDescription": "",
+    "shortDescription": "",
+    "hashtags": [],
+    "keywords": []
+  },
+  "thumbnail": [
+    {
+      "mainText": "",
+      "secondaryText": "",
+      "layout": "",
+      "visualFocus": "",
+      "textColor": ""
+    }
+  ],
+  "retention": {
+    "openingStrategy": "",
+    "pacing": "",
+    "visualChanges": [],
+    "captionSuggestions": [],
+    "curiosityStrategy": "",
+    "payoffStrategy": "",
+    "ctaPlacement": "",
+    "weakPoints": [],
+    "improvements": []
+  },
+  "editing": {
+    "musicStyle": "",
+    "captionStyle": "",
+    "transitions": [],
+    "soundEffects": [],
+    "exportSettings": ""
+  },
+  "safetyNotes": [],
+  "factVerificationNotes": []
+}
+
+Use structured output support if available from the AI provider.
+
+Validate every response before displaying it.
+
+---
+
+10. CONTENT HISTORY AND PROJECT MANAGEMENT
+
+Create a My Projects page.
+
+Features:
+
+- Search projects
+- Filter by language
+- Filter by category
+- Sort by newest or oldest
+- Open project
+- Edit project
+- Duplicate project
+- Rename project
+- Favorite project
+- Delete project with confirmation
+- Pagination
+
+Automatically save successful generations.
+
+Use soft deletion where appropriate.
+
+Allow users to access only their own projects.
+
+---
+
+11. CONTENT TEMPLATES
+
+Create prebuilt templates:
+
+1. Emotional animal rescue
+2. Interesting facts
+3. Motivational story
+4. Funny short
+5. Educational explainer
+6. Suspense story
+7. Technology news
+8. Historical story
+9. Science fact
+10. Before-and-after transformation
+11. Mythology storytelling
+12. Product explanation
+13. Top-five list
+14. Question-and-answer short
+15. Cinematic narration
+
+Clicking a template should prefill the generator.
+
+Templates should remain editable.
+
+Clearly distinguish fictional storytelling from factual reporting.
+
+---
+
+12. BRAND VOICE
+
+Create a Brand Voice settings page.
+
+Allow users to save:
+
+- Brand name
+- Preferred language
+- Preferred dialect
+- Tone
+- Favorite opening style
+- Preferred CTA
+- Words to avoid
+- Words to include
+- Target audience
+- Preferred script length
+
+Allow users to create multiple brand voices according to their plan.
+
+Use these settings during generation when selected.
+
+---
+
+13. SUBSCRIPTION AND PRICING SYSTEM
+
+Create a beautiful pricing page at "/pricing".
+
+Display monthly pricing in Indian Rupees.
+
+Free plan — ₹0/month
+
+- 5 content packages per month
+- Standard generation
+- Basic templates
+- Project history
+- Copy and TXT export
+
+Button: Get Started Free
+
+Starter — ₹99/month
+
+- 50 content packages per month
+- All standard languages
+- Scene prompts
+- Voice-over text
+- SEO suggestions
+- Project history
+- Standard support
+
+Button: Choose Starter
+
+Creator — ₹299/month
+
+Mark as:
+
+Most Popular
+
+- 200 content packages per month
+- Advanced storytelling options
+- Brand voice profiles
+- All content templates
+- Advanced retention suggestions
+- All available export formats
+- Priority generation queue
+- Priority support
+
+Button: Choose Creator
+
+Pro — ₹599/month
+
+- 500 content packages per month
+- All Creator features
+- Additional brand voices
+- Bulk topic generation if implemented
+- Early access to new features
+- Premium support
+
+Button: Choose Pro
+
+Important:
+
+- These are initial proposed pricing values.
+- Keep plans and credit limits editable from the admin panel.
+- Do not claim unlimited generations.
+- Display monthly renewal terms clearly.
+- Display taxes and final checkout amount where applicable.
+- Explain cancellation and renewal behavior.
+- No fake discounts or countdown timers.
+
+Credit system
+
+Use:
+
+- 1 standard content package = 1 credit
+- Partial section regeneration = configurable cost
+- Failed generation = no credit deducted
+- Credits reset according to plan billing rules
+- Do not allow client-side credit manipulation
+
+Track all credit transactions in the database.
+
+---
+
+14. RAZORPAY PAYMENT INTEGRATION
+
+Integrate Razorpay securely for Indian subscription payments.
+
+Create:
+
+- Checkout flow
+- Payment verification
+- Subscription creation
+- Subscription cancellation
+- Payment history
+- Invoice links where supported
+- Webhook handling
+
+Create server routes:
+
+- "POST /api/payments/create-subscription"
+- "POST /api/payments/verify"
+- "POST /api/webhooks/razorpay"
+- "POST /api/payments/cancel"
+
+Requirements:
+
+- Never expose secret keys.
+- Verify webhook signatures.
+- Verify payment status server-side.
+- Make webhook processing idempotent.
+- Prevent duplicate credit allocation.
+- Do not upgrade a plan solely based on frontend success.
+- Record payment and subscription status.
+- Handle failed and cancelled payments.
+- Provide a test-mode setup.
+- Clearly distinguish test payments from live payments.
+
+If Razorpay credentials are unavailable, show a configuration-required message instead of fake payment success.
+
+---
+
+15. DATABASE DESIGN
+
+Create Supabase SQL migrations.
+
+Tables:
+
+profiles
+
+- id UUID, references auth.users
+- full_name TEXT
+- email TEXT
+- avatar_url TEXT
+- role TEXT, default user
+- created_at TIMESTAMPTZ
+- updated_at TIMESTAMPTZ
+
+plans
+
+- id UUID
+- name TEXT
+- monthly_price NUMERIC
+- monthly_credits INTEGER
+- features JSONB
+- razorpay_plan_id TEXT
+- is_active BOOLEAN
+- created_at TIMESTAMPTZ
+
+subscriptions
+
+- id UUID
+- user_id UUID
+- plan_id UUID
+- provider_subscription_id TEXT
+- status TEXT
+- current_period_start TIMESTAMPTZ
+- current_period_end TIMESTAMPTZ
+- cancel_at_period_end BOOLEAN
+- created_at TIMESTAMPTZ
+
+projects
+
+- id UUID
+- user_id UUID
+- title TEXT
+- topic TEXT
+- category TEXT
+- language TEXT
+- dialect TEXT
+- duration_seconds INTEGER
+- tone TEXT
+- visual_style TEXT
+- platform TEXT
+- input_settings JSONB
+- generated_content JSONB
+- is_favorite BOOLEAN
+- deleted_at TIMESTAMPTZ
+- created_at TIMESTAMPTZ
+- updated_at TIMESTAMPTZ
+
+credit_balances
+
+- user_id UUID
+- available_credits INTEGER
+- updated_at TIMESTAMPTZ
+
+credit_transactions
+
+- id UUID
+- user_id UUID
+- project_id UUID, nullable
+- amount INTEGER
+- transaction_type TEXT
+- description TEXT
+- idempotency_key TEXT
+- created_at TIMESTAMPTZ
+
+brand_voices
+
+- id UUID
+- user_id UUID
+- name TEXT
+- settings JSONB
+- created_at TIMESTAMPTZ
+
+payments
+
+- id UUID
+- user_id UUID
+- provider_payment_id TEXT
+- provider_subscription_id TEXT
+- amount NUMERIC
+- currency TEXT
+- status TEXT
+- created_at TIMESTAMPTZ
+
+feedback
+
+- id UUID
+- user_id UUID
+- project_id UUID
+- rating INTEGER
+- comment TEXT
+- created_at TIMESTAMPTZ
+
+support_tickets
+
+- id UUID
+- user_id UUID
+- subject TEXT
+- message TEXT
+- status TEXT
+- created_at TIMESTAMPTZ
+
+webhook_events
+
+- id UUID
+- provider_event_id TEXT, unique
+- event_type TEXT
+- processed_at TIMESTAMPTZ
+
+Add:
+
+- Foreign keys
+- Appropriate indexes
+- Unique constraints
+- Updated-at triggers
+- Row Level Security
+- Ownership-based policies
+- Secure administrative access
+- Atomic credit deduction functions
+- Idempotency protections
+
+Never allow users to update their own role, payment status or subscription entitlements directly.
+
+---
+
+16. SETTINGS PAGE
+
+Include tabs:
+
+Profile
+
+- Name
+- Email
+- Avatar
+- Update profile
+
+Preferences
+
+- Default language
+- Default duration
+- Default tone
+- Default platform
+- Theme
+
+Security
+
+- Change password
+- Active sessions where supported
+- Sign out
+
+Billing
+
+- Current plan
+- Remaining credits
+- Next billing date
+- Upgrade
+- Cancel subscription
+- Payment history
+
+Privacy
+
+- Export account data if implemented
+- Delete account
+- Confirmation before deletion
+
+Notifications
+
+- Product updates
+- Billing notifications
+- Generation notifications
+
+Only display notification preferences that have working backend support.
+
+---
+
+17. ADMIN DASHBOARD
+
+Create a protected admin route at "/admin".
+
+Admin access must be verified server-side.
+
+Dashboard cards:
+
+- Total registered users
+- Active subscriptions
+- Total successful generations
+- Total failed generations
+- Total credits consumed
+- Recorded revenue
+- New users
+
+Use real database data only.
+
+Admin pages:
+
+- Overview
+- Users
+- Projects
+- Subscription plans
+- Payments
+- AI usage
+- Feedback
+- Support tickets
+- System settings
+
+Admin capabilities:
+
+- Search users
+- View subscription status
+- Adjust plans
+- Activate or deactivate pricing plans
+- Configure credit limits
+- Review generation errors
+- Review user feedback
+- Manage support tickets
+- Configure generation limits
+- View system health
+
+Protect sensitive user information and restrict unnecessary access.
+
+---
+
+18. MOBILE EXPERIENCE
+
+The website must work beautifully on mobile.
+
+Requirements:
+
+- Responsive layout
+- Mobile navigation drawer
+- Sticky bottom Generate button where useful
+- Large touch targets
+- Readable Telugu text
+- No horizontal overflow
+- Fast loading
+- Easy copy buttons
+- Smooth scrolling
+- Collapsible result sections
+- Responsive pricing cards
+- Accessible contrast
+
+The mobile dashboard should feel like a premium creator application.
+
+---
+
+19. DEMO MODE
+
+Create a public demo page where visitors can explore a sample content package without registering.
+
+Use one clearly labeled fictional example.
+
+Example topic:
+
+“A loyal street dog helps a lost child find his family.”
+
+Show:
+
+- Three sample hooks
+- Telugu narration
+- Four scene prompts
+- Sample titles
+- Hashtags
+- Thumbnail text
+- Retention recommendations
+
+Label it:
+
+Sample AI-generated content — fictional demonstration.
+
+Do not consume credits in public demo mode.
+
+Do not expose unrestricted AI API access to anonymous visitors.
+
+---
+
+20. ERROR HANDLING AND USER EXPERIENCE
+
+Implement:
+
+- Loading skeletons
+- Empty states
+- Error states
+- Success notifications
+- Retry generation
+- Copy confirmation
+- Save confirmation
+- Delete confirmation
+- Credit limit messages
+- Session expiration handling
+- Network error handling
+- AI timeout handling
+- Invalid response handling
+- Payment failure handling
+
+Example credit-limit message:
+
+You've used your available credits. Upgrade your plan or wait until your next credit reset.
+
+Example generation failure:
+
+We couldn't generate your content this time. Please try again. No credit was charged for this failed attempt.
+
+---
+
+21. SECURITY REQUIREMENTS
+
+Implement production-oriented security:
+
+- Server-side authentication
+- Authorization checks
+- Supabase RLS
+- Input validation
+- Output validation
+- Rate limiting
+- API abuse protection
+- Secure environment variables
+- Payment signature verification
+- Webhook idempotency
+- CORS restrictions where appropriate
+- Safe error messages
+- No secrets in logs
+- No API keys in frontend bundles
+- Secure redirect validation
+- Server-side subscription enforcement
+
+Treat all user input as untrusted data.
+
+Do not allow users to override system-level safety rules through custom prompts.
+
+---
+
+22. RESPONSIBLE CONTENT FEATURES
+
+Add practical creator guidance:
+
+- Use original scripts and visuals.
+- Verify factual claims before publishing.
+- Avoid staged animal rescues.
+- Obtain necessary rights for music and footage.
+- Do not misrepresent fictional events as real.
+- Avoid misleading thumbnails and titles.
+- Review AI-generated Telugu for naturalness.
+- Follow the destination platform's current policies.
+- Disclose synthetic or altered content where required.
+
+Do not guarantee YouTube monetization or viral performance.
+
+---
+
+23. PERFORMANCE AND SEO
+
+Optimize the public website for:
+
+- Fast loading
+- Semantic HTML
+- Search-engine-friendly pages
+- Metadata
+- Open Graph previews
+- Sitemap
+- Robots.txt
+- Accessible navigation
+- Responsive images
+- Lazy loading
+- Clean URLs
+
+Suggested public URLs:
+
+- "/"
+- "/features"
+- "/pricing"
+- "/demo"
+- "/faq"
+- "/contact"
+- "/privacy"
+- "/terms"
+
+Application URLs:
+
+- "/login"
+- "/signup"
+- "/dashboard"
+- "/dashboard/create"
+- "/dashboard/projects"
+- "/dashboard/templates"
+- "/dashboard/brand-voice"
+- "/dashboard/billing"
+- "/dashboard/settings"
+
+---
+
+24. LANDING PAGE COPY
+
+Use the following polished copy.
+
+Hero:
+
+Your next short starts with one idea.
+
+Subheading:
+
+Turn a simple topic into hooks, scripts, scene prompts, voice-over text, titles, hashtags and editing suggestions — powered by AI.
+
+Primary button:
+
+Start Creating Free
+
+Secondary button:
+
+See How It Works
+
+Feature heading:
+
+Everything you need before you start editing.
+
+Pricing heading:
+
+Simple pricing for growing creators.
+
+Final CTA:
+
+One topic. More creative possibilities.
+
+Start building your next short today.
+
+---
+
+25. INITIAL TEST CASE
+
+Test the application with:
+
+Topic:
+“A small street dog helps a lost child find his family.”
+
+Category:
+Animal Stories
+
+Language:
+Telugu
+
+Dialect:
+Telangana conversational Telugu
+
+Duration:
+45 seconds
+
+Tone:
+Emotional and natural
+
+Visual style:
+Cinematic realistic
+
+Platform:
+YouTube Shorts
+
+Hook style:
+Emotional opening
+
+Generate a complete content package.
+
+Verify:
+
+- Natural Telugu
+- Appropriate narration length
+- Five distinct hooks
+- Logical story
+- Consistent characters
+- Correct scene timing
+- Relevant hashtags
+- Original wording
+- No false claims about a real event
+- Useful editing instructions
+- Functional copy buttons
+- Successful database save
+- Correct credit deduction
+
+Also test:
+
+- English generation
+- Invalid input
+- Empty topic
+- Insufficient credits
+- AI API failure
+- Expired session
+- Payment webhook duplication
+- Mobile layout
+
+---
+
+26. PROJECT STRUCTURE
+
+Create a clean structure similar to:
+
+shortsviral-ai/
+├── app/
+│   ├── page.tsx
+│   ├── pricing/
+│   ├── demo/
+│   ├── login/
+│   ├── signup/
+│   ├── dashboard/
+│   │   ├── page.tsx
+│   │   ├── create/
+│   │   ├── projects/
+│   │   ├── templates/
+│   │   ├── brand-voice/
+│   │   ├── billing/
+│   │   └── settings/
+│   ├── admin/
+│   └── api/
+│       ├── generate/
+│       ├── projects/
+│       ├── payments/
+│       └── webhooks/
+├── components/
+│   ├── landing/
+│   ├── dashboard/
+│   ├── generator/
+│   ├── results/
+│   ├── pricing/
+│   └── ui/
+├── lib/
+│   ├── supabase/
+│   ├── gemini/
+│   ├── razorpay/
+│   ├── validation/
+│   └── credits/
+├── supabase/
+│   └── migrations/
+├── types/
+├── public/
+├── .env.example
+└── README.md
+
+Adapt this structure if the selected framework uses a different convention.
+
+---
+
+27. DEVELOPMENT PRIORITY
+
+Build in this order:
+
+Phase 1 — Functional MVP
+
+- Landing page
+- Authentication
+- Dashboard
+- AI content generator
+- Structured results
+- Copy buttons
+- Project history
+- Free credits
+- Responsive design
+
+Phase 2 — Commercial features
+
+- Pricing page
+- Razorpay subscriptions
+- Credit enforcement
+- Billing history
+- Admin dashboard
+
+Phase 3 — Advanced features
+
+- Brand voice
+- Templates
+- Favorites
+- Advanced exports
+- Partial regeneration
+- Thumbnail preview
+- Optional TTS integration
+
+Phase 4 — Future expansion
+
+- Bulk topic generation
+- Team workspaces
+- YouTube Analytics integration with explicit user authorization
+- Performance insights based on real data
+- Additional Indian languages
+- Content calendar
+- AI thumbnail image integration
+- Video generation integrations
+
+Do not pretend future features are already working.
+
+---
+
+28. FINAL BUILD REQUIREMENTS
+
+Before completing the project:
+
+1. Make every visible button functional.
+2. Remove dead links.
+3. Remove placeholder lorem ipsum.
+4. Connect real database operations.
+5. Connect the AI endpoint.
+6. Validate AI responses.
+7. Protect API keys.
+8. Implement authentication.
+9. Implement credit checks.
+10. Implement payment verification.
+11. Test mobile responsiveness.
+12. Fix console errors.
+13. Fix TypeScript errors.
+14. Test loading and error states.
+15. Ensure generated Telugu text renders correctly.
+16. Ensure users cannot access other users' projects.
+17. Ensure failed AI requests do not incorrectly deduct credits.
+18. Ensure pricing is configurable.
+19. Ensure demo content is labeled.
+20. Ensure unconfigured features are not advertised as working.
+21. Include SQL migrations.
+22. Include environment variable examples.
+23. Include a complete README.
+24. Include deployment instructions.
+25. Include a production-readiness checklist.
+
+---
+
+29. README AND DEPLOYMENT INSTRUCTIONS
+
+Provide clear beginner-friendly instructions explaining:
+
+- How to install dependencies
+- How to create a Supabase project
+- How to configure authentication
+- How to run database migrations
+- How to obtain and configure a Gemini API key
+- How to configure Razorpay test mode
+- How to configure Razorpay webhooks
+- How to set environment variables
+- How to run locally
+- How to deploy to Vercel
+- How to create the first admin account securely
+- How to switch from test mode to live mode
+- How to verify production security
+- Which features require paid third-party services
+
+Include commands for local installation and testing.
+
+---
+
+30. EXPECTED FINAL RESULT
+
+Build ShortsViral AI as a complete, premium, functional SaaS product.
+
+The user experience should be:
+
+1. Visit the website.
+2. Create a free account.
+3. Open the dashboard.
+4. Enter a topic.
+5. Select Telugu and 45 seconds.
+6. Click Generate.
+7. Receive a complete content package.
+8. Edit or copy the script.
+9. Copy individual scene prompts.
+10. Copy titles, descriptions and hashtags.
+11. Save the project.
+12. Upgrade when more credits are needed.
+
+Prioritize real functionality over decorative complexity.
+
+Start by building the database, authentication, generator, results workspace and project history. Then implement payments, administration and advanced features.
+
+Deliver working source code, a polished interface, secure integrations and clear deployment instructions. Do not stop at a design mockup.
